@@ -6,9 +6,10 @@ app.set('view engine', 'pug');
 app.use(express.static(__dirname + '/public'));
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
+require('dotenv').config();
 
 // * Please DO NOT INCLUDE the private app access token in your repo. Don't do this practicum in your normal account.
-const PRIVATE_APP_ACCESS = 'pat-na1-28024345-37d4-4440-bb86-ed2dd7c653b9';
+const PRIVATE_APP_ACCESS = process.env.PRIVATE_APP_ACCESS;
 
 //checking the right coe
 
