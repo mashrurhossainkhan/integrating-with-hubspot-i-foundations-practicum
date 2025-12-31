@@ -1,28 +1,122 @@
-# Welcome to the Integrating With HubSpot I: Foundations Practicum
+Integrating With HubSpot I: Foundations Practicum
 
-This repository is for the Integrating With HubSpot I: Foundations course. This practicum is one of two requirements for receiving your Integrating With HubSpot I: Foundations certification. You must also take the exam and receive a passing grade (at least 75%).
+This repository contains my submission for the Integrating With HubSpot I: Foundations Practicum.
 
-To read the full directions, please go to the [practicum instructions](https://app.hubspot.com/academy/l/tracks/1092124/1093824/5493?language=en).
+The purpose of this project is to demonstrate how to build a Node.js application that integrates with the HubSpot CRM using HubSpot public APIs, following recommended best practices.
 
-**Put your HubSpot developer test account custom objects URL link here:** https://app.hubspot.com/contacts/49192069/objects/0-1/views/all/list
+📌 Project Overview
 
-___
-## Tips:
-- Commit to your repository often. Even if you make small tweaks to your code, it’s best to be committing to your repository frequently.
-- The subject of the custom object is up to you. Feel free to get creative!
-- Please create a test account and include your private app access token in your repo.
-- Ensure you re-merge any working branches into the main branch.
-- DO NOT ADD YOUR PRIVATE APP TOKEN TO YOUR REPOSITORY. 
+This Node.js application allows users to:
 
-## Pre-requisites:
-- Using [Node](https://nodejs.org/en/download) and node packages
-- Using [Express](https://expressjs.com/en/starter/installing.html)
-- Using [Axios](https://axios-http.com/docs/intro)
-- Using [Pug templating system](https://pugjs.org/api/getting-started.html)
-- Using the command line
-- Using [Git and GitHub](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+View CRM records on a homepage
 
-## Requirements
-- All work must be your own. During the grading process we will check the revision history. Submissions that do not meet this requirement will not be considered.
-- You must have at least two new routes in your index.js file and one new pug template for the homepage.
-- You must create a developer test account and link to it in your README.md file. Submissions that do not meet this requirement will not be considered.
+Create new CRM records using a form
+
+Automatically redirect back to the homepage after record creation
+
+The application uses the HubSpot Contacts object as permitted by the practicum instructions, along with three custom contact properties.
+
+🛠️ Technologies Used
+
+Node.js
+
+Express
+
+Axios
+
+Pug (templating engine)
+
+dotenv
+
+HubSpot CRM API
+
+🔧 Custom Properties Used
+
+The following custom contact properties were created and used in this project:
+
+custom_property_1 (string)
+
+custom_property_2 (string)
+
+custom_property_3 (string)
+
+These properties are used to create and display CRM records in the application.
+
+🧭 Application Routes
+
+The application includes the following routes:
+
+GET /
+Retrieves CRM contact records from HubSpot and displays them on the homepage.
+
+GET /update-cobj
+Renders a form that allows users to create a new CRM record.
+
+POST /update-cobj
+Sends form data to the HubSpot API to create a new CRM record and redirects back to the homepage.
+
+🔐 Authentication & Security
+
+This application uses a HubSpot Private App access token for authentication.
+
+The token is loaded using environment variables
+
+The token is not committed to the repository
+
+The .env file is included in .gitignore
+
+📋 HubSpot List View Link
+
+Below is the link to the list view of the object used in this practicum (from my developer test account):
+
+https://app.hubspot.com/contacts/<TEST_ACCOUNT_ID>/objects/0-1/views/all/list
+
+Replace <TEST_ACCOUNT_ID> with your actual HubSpot test account ID.
+
+▶️ How to Run the Project Locally
+
+Clone the repository:
+
+git clone <repository-url>
+
+Install dependencies:
+
+npm install
+
+Create a .env file in the project root:
+
+PRIVATE_APP_ACCESS=your_hubspot_private_app_token
+
+Start the application:
+
+node index.js
+
+Open your browser and visit:
+
+http://localhost:3000
+
+✅ Practicum Requirements Checklist
+
+Node.js application using Express
+
+Axios used for HubSpot API calls
+
+Three application routes implemented
+
+Two Pug templates (homepage and form)
+
+CRM record creation via POST request
+
+Redirect after record creation
+
+Developer test account used
+
+Three custom contact properties created
+
+No private tokens committed to the repository
+
+Public GitHub repository with meaningful commit history
+
+📝 Notes
+
+This project was created solely for the Integrating With HubSpot I: Foundations Practicum and follows all instructions and requirements provided by HubSpot Academy.
