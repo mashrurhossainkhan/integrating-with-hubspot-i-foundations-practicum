@@ -6,6 +6,19 @@ html
     link(rel="stylesheet", href="/css/style.css")
 
   body
-    h1 Update Custom Object Form
+    h1 Update Contact Form
+
+    .form-wrapper
+      form(action="/update-cobj" method="POST")
+        label(for="custom_property_1") Custom Property 1
+        input(type="text" name="custom_property_1" required)
+
+        label(for="custom_property_2") Custom Property 2
+        input(type="text" name="custom_property_2" required)
+
+        label(for="custom_property_3") Custom Property 3
+        input(type="text" name="custom_property_3" required)
+
+        input(type="submit" value="Create Contact")
 
     a(href="/") Return to the homepage

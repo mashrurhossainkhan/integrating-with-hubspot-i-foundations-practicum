@@ -1,21 +1,4 @@
 
-5. Add to your README a link to the list view of the custom object you made. Your link should look like this: https://app.hubspot.com/contacts/<test-account-id>/objects/<custom-object-id>/views/all/list
-
-This link should be from the test account you created earlier.
-
-8. In the index.js file, you’ll create three routes:
-
-An app.get for the homepage ("/").
-An app.get for rendering the HTML form in a pug template called updates. (“/update-cobj”)
-The HTML form should have fields to create a new CRM record with the three custom properties you created.
-An app.post for the route ("/update-cobj") that sends along the data captured by the HTML form.
-Note: Inside of the practicum repository, you’re provided with sample code that calls contacts, not custom objects, to help you understand how your code should be structured.
-
-9. First, create an app.get route for “/update-cobj”.
-
-Create a new  
-Render the updates template and pass along a page title called Update Custom Object Form | Integrating With HubSpot I Practicum.
-In the updates pug template, add a link “Return to the homepage” that links to the root route.
 10. Next, let’s focus on the code you’ll write inside of the app.post route.
 
 Make a POST request with the HTML form data to create a new CRM record.

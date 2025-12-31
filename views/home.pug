@@ -1,0 +1,24 @@
+doctype html
+html
+  head
+    title= title
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    link(rel="stylesheet", href="/css/style.css")
+
+  body
+    h1 Contacts
+
+    a(href="/update-cobj") Add to this table
+
+    .cards
+      each contact in data
+        .card
+          p
+            strong Custom Property 1:
+            |  #{contact.properties.custom_property_1 || ''}
+          p
+            strong Custom Property 2:
+            |  #{contact.properties.custom_property_2 || ''}
+          p
+            strong Custom Property 3:
+            |  #{contact.properties.custom_property_3 || ''}
